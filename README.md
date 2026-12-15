@@ -3,6 +3,7 @@
 ## Available
 
 - [**afterburner**](afterburner/README.md) — pace AI-provider quota through CodexBar and keep a notepad of useful work for the next surplus.
+- [**mots-d-expert**](mots-d-expert/README.md) — in French: research the vocabulary, working order and quality criteria of a professional before a task in an unfamiliar field, then rewrite the request in those terms.
 
 ## In progress
 

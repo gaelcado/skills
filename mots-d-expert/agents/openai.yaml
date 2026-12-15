@@ -1,0 +1,6 @@
+interface:
+  display_name: "Mots d'expert"
+  short_description: "Trouve les mots d'un pro et réécrit ta demande"
+  default_prompt: "Je veux [ce que je veux, avec mes mots à moi]. Je ne connais pas ce domaine."
+policy:
+  allow_implicit_invocation: true
